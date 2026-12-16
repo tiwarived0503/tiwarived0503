@@ -1,8 +1,8 @@
 {
   "username": "tiwarived0503",
   "name": "Ved Amit Tiwari",
-  "total_contributions": 20,
-  "current_streak": 0,
+  "total_contributions": 24,
+  "current_streak": 1,
   "longest_streak": 2,
   "weekly_totals": [
     0,
@@ -57,23 +57,19 @@
     0,
     0,
     1,
-    0
+    4
   ],
   "top_languages": [
+    {
+      "name": "HTML",
+      "bytes": 89308
+    },
     {
       "name": "Python",
       "bytes": 28009
     }
   ],
   "days": [
-    {
-      "date": "2025-12-15",
-      "count": 0
-    },
-    {
-      "date": "2025-12-16",
-      "count": 0
-    },
     {
       "date": "2025-12-17",
       "count": 0
@@ -1524,6 +1520,14 @@
     },
     {
       "date": "2026-12-14",
+      "count": 0
+    },
+    {
+      "date": "2026-12-15",
+      "count": 4
+    },
+    {
+      "date": "2026-12-16",
       "count": 0
     }
   ]
