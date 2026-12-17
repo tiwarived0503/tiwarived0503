@@ -2,7 +2,7 @@
   "username": "tiwarived0503",
   "name": "Ved Amit Tiwari",
   "total_contributions": 24,
-  "current_streak": 1,
+  "current_streak": 0,
   "longest_streak": 2,
   "weekly_totals": [
     0,
@@ -70,10 +70,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-12-17",
-      "count": 0
-    },
     {
       "date": "2025-12-18",
       "count": 0
@@ -1528,6 +1524,10 @@
     },
     {
       "date": "2026-12-16",
+      "count": 0
+    },
+    {
+      "date": "2026-12-17",
       "count": 0
     }
   ]
